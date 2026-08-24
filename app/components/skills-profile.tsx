@@ -1,6 +1,6 @@
 export default function SkillsProfile() {
-  const frontendSkills = ["HTML", "CSS", "JavaScript", "React", "Next.js", "Tailwind CSS", "Typescript", "Flutter", "Dart"];
-  const backendSkills = ["Node.js", "Express", "Python", "PHP", "REST APIs", "Laravel", "R Programming"];
+  const frontendSkills = ["HTML", "CSS", "JavaScript", "React", "Next.js", "Tailwind CSS", "Typescript", "Flutter", "Dart", "Bootstrap"];
+  const backendSkills = ["Node.js", "Java", "Python", "PHP", "REST APIs", "Laravel", "R Programming"];
   const databaseSkills = ["MySQL", "PostgreSQL", "MongoDB", "Firebase"];
   const aiSkills = ["TensorFlow", "OpenAI API", "Pandas", "Computer Vision"];
   const noCodeSkills = ["Google Sites", "Webflow", "Figma", "Shopify", "WordPress"];

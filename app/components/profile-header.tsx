@@ -5,21 +5,21 @@ import Link from "next/link";
 import { useState } from "react";
 
 const navLinks = [
-  { href: "/about", label: "About" },
-  { href: "/skills", label: "Skills" },
-  { href: "/experience", label: "Experience" },
-  { href: "/projects", label: "Projects" },
-  { href: "/certifications", label: "Certifications" },
-  { href: "/contact", label: "Contact" },
+  { href: "#about", label: "About" },
+  { href: "#skills", label: "Skills" },
+  { href: "#experience", label: "Experience" },
+  { href: "#projects", label: "Projects" },
+  { href: "#certifications", label: "Certifications" },
+  { href: "#contact", label: "Contact" },
 ];
 
 export default function ProfileHeader() {
   const [menuOpen, setMenuOpen] = useState(false);
 
   return (
-    <header className="relative w-full py-5 flex items-center justify-center bg-gradient-to-r from-slate-900 via-slate-800 to-slate-900 shadow-lg">
+    <header className="sticky top-0 z-50 relative w-full py-5 flex items-center justify-center bg-gradient-to-r from-slate-900 via-slate-800 to-slate-900 shadow-lg">
       <div className="flex items-center justify-between w-full max-w-5xl px-6">
-        <Link href="/" className="flex items-center gap-3 text-xl font-bold text-white tracking-tight hover:text-cyan-400 transition-colors">
+        <Link href="#home" className="flex items-center gap-3 text-xl font-bold text-white tracking-tight hover:text-cyan-400 transition-colors">
           <Image src="/header-icon.png" alt="Ivan Meir Morada" width={36} height={36} className="rounded-full" />
           Ivan Meir Morada
         </Link>
