@@ -1,6 +1,17 @@
 export default function ExperienceProfile() {
   const experiences = [
     {
+      role: "IT & System Security Admin",
+      company: "Digital Minds BPO Services, Inc.",
+      period: "September 2026 - Present",
+      description: [
+        "Troubleshoot hardware, software, and workstation issues to restore functionality and minimize disruptions to daily production operations.",
+        "Diagnose network connectivity and browser-based application issues, including headset and microphone problems, to help maintain reliable communication and workflow continuity.",
+        "Provide technical assistance to employees and support system administration and security-related tasks to promote reliable and secure IT operations.",
+      ],
+      tools: ["Windows 11", "Hardware Troubleshooting", "Network Troubleshooting", "IT Support", "System Security"],
+    },
+    {
       role: "Software & Web Developer",
       company: "Filzof Innovations",
       period: "August 2025 - November 2025",
