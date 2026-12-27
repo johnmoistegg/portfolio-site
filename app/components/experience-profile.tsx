@@ -3,7 +3,7 @@ export default function ExperienceProfile() {
     {
       role: "IT & System Security Admin",
       company: "Digital Minds BPO Services, Inc.",
-      period: "September 2026 - Present",
+      period: "September 2026 - November 2026",
       description: [
         "Troubleshoot hardware, software, and workstation issues to restore functionality and minimize disruptions to daily production operations.",
         "Diagnose network connectivity and browser-based application issues, including headset and microphone problems, to help maintain reliable communication and workflow continuity.",
