@@ -3,7 +3,7 @@ import Image from "next/image";
 export default function CertificationsProfile() {
   const certifications = [
     {
-      title: "Claude Academy Badge",
+      title: "Claude Code 101",
       issuer: "Anthropic",
       date: "January 2027",
       credentialId: "bf8212ef-6558-4ea6-9102-5aa3b19c1227",
