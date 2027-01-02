@@ -111,8 +111,7 @@ export default function CertificationsProfile() {
 
   const ClaudeLogo = () => (
     <svg className="w-6 h-6 mb-2 mx-auto" viewBox="0 0 24 24" fill="#D97757">
-      <path d="M12 2L14 8.5L20 10L14 11.5L12 18L10 11.5L4 10L10 8.5L12 2Z" />
-      <path d="M12 6L13 9L16 10L13 11L12 14L11 11L8 10L11 9L12 6Z" fill="white" opacity="0.3" />
+      <path d="M12 0L14.4 8.4L22.8 10.8L14.4 13.2L12 21.6L9.6 13.2L1.2 10.8L9.6 8.4L12 0Z" />
     </svg>
   );
 
@@ -125,7 +124,9 @@ export default function CertificationsProfile() {
             <div key={index} className="text-left bg-slate-50 border border-slate-200 rounded-xl p-4 flex flex-col">
               {cert.issuer === "Google" && <GoogleLogo />}
               {cert.issuer === "Udemy" && <UdemyLogo />}
-              {cert.issuer === "Anthropic" && <ClaudeLogo />}
+              {cert.issuer === "Anthropic" && (
+                <Image src="/claude-symbol.png" alt="Claude" width={32} height={32} className="mx-auto mb-2" />
+              )}
               {cert.location === "University of Camarines Norte" && (
                 <Image src="/ucn_logo.png" alt="UCN" width={32} height={32} className="mx-auto mb-2" />
               )}
