@@ -3,6 +3,13 @@ import Image from "next/image";
 export default function CertificationsProfile() {
   const certifications = [
     {
+      title: "Claude Academy Badge",
+      issuer: "Anthropic",
+      date: "January 2027",
+      credentialId: "bf8212ef-6558-4ea6-9102-5aa3b19c1227",
+      link: "https://academy.claude.com/badges/bf8212ef-6558-4ea6-9102-5aa3b19c1227",
+    },
+    {
       title: "Google AI Essentials",
       issuer: "Google",
       date: "December 2024",
@@ -102,6 +109,12 @@ export default function CertificationsProfile() {
     </svg>
   );
 
+  const ClaudeLogo = () => (
+    <svg className="w-6 h-6 mb-2 mx-auto" viewBox="0 0 24 24" fill="none">
+      <path d="M12 2L14.5 9.5H22L16 14L18.5 21.5L12 17L5.5 21.5L8 14L2 9.5H9.5L12 2Z" fill="#D97706"/>
+    </svg>
+  );
+
   return (
     <section className="py-8 md:py-12 flex flex-col items-center text-center px-4">
       <h2 className="text-2xl md:text-3xl font-bold text-slate-900 mb-4">Certifications & Seminars</h2>
@@ -111,6 +124,7 @@ export default function CertificationsProfile() {
             <div key={index} className="text-left bg-slate-50 border border-slate-200 rounded-xl p-4 flex flex-col">
               {cert.issuer === "Google" && <GoogleLogo />}
               {cert.issuer === "Udemy" && <UdemyLogo />}
+              {cert.issuer === "Anthropic" && <ClaudeLogo />}
               {cert.location === "University of Camarines Norte" && (
                 <Image src="/ucn_logo.png" alt="UCN" width={32} height={32} className="mx-auto mb-2" />
               )}
