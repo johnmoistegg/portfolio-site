@@ -110,9 +110,9 @@ export default function CertificationsProfile() {
   );
 
   const ClaudeLogo = () => (
-    <svg className="w-6 h-6 mb-2 mx-auto" viewBox="0 0 24 24" fill="none">
-      <path d="M12 2L14.5 9.5H22L16 14L18.5 21.5L12 17L5.5 21.5L8 14L2 9.5H9.5L12 2Z" fill="#D97706"/>
-      <path d="M12 5L13.5 9.5H18L14.5 12L16 16.5L12 14L8 16.5L9.5 12L6 9.5H10.5L12 5Z" fill="#F59E0B"/>
+    <svg className="w-6 h-6 mb-2 mx-auto" viewBox="0 0 24 24" fill="#D97757">
+      <path d="M12 2L14 8.5L20 10L14 11.5L12 18L10 11.5L4 10L10 8.5L12 2Z" />
+      <path d="M12 6L13 9L16 10L13 11L12 14L11 11L8 10L11 9L12 6Z" fill="white" opacity="0.3" />
     </svg>
   );
 
